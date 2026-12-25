@@ -1,0 +1,11 @@
+colorama
+pwinput
+rich
+python-dotenv
+pyotp
+yagmail
+argon2-cffi
+questionary
+qrcode
+pillow
+click
